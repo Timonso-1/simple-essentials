@@ -10,4 +10,4 @@ plugins {
     id("dev.slne.surf.api.gradle.settings") version "+"
 }
 
-rootProject.name = "SimpleEssentials"
+rootProject.name = "simple-essentials"
